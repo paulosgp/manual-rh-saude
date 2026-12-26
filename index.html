@@ -54,235 +54,328 @@ footer a,section a{color:var(--accent)}
 .botao.sec{background:var(--accent-soft);color:var(--accent)}
 .botao:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+figure{margin:6px 0 2px}
+figure img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:10px;background:#fff}
+figcaption{color:var(--muted);font-size:.88rem;margin-top:5px}
 </style>
 
 <div class="wrap">
   <header>
     <span class="eyebrow">Secretaria Municipal da Saúde · São Mateus do Sul</span>
     <h1>Manual do RH Saúde</h1>
-    <p class="lead">Para a Fernanda Gabardo Gugelmin, responsável pelo RH. Você tem o papel de Administração, com todas as permissões. Este manual explica o que o RH faz no sistema: férias, banco de horas, folgas, horas extras e os papéis que chegam das unidades. Versão de 23/10/2026.</p>
+    <p class="lead">Para a Fernanda Gabardo Gugelmin, diretora e responsável pelo RH. Explica o que você faz no sistema: aprovar, autorizar, lançar e receber documentos. Versão de 26/12/2026, já com as telas novas.</p>
   </header>
 
   <nav aria-label="Índice">
     <h2>Neste manual</h2>
     <ol>
+      <li><a href="#novo">O que mudou</a></li>
       <li><a href="#entrar">Entrar</a></li>
-      <li><a href="#menu">O menu</a></li>
+      <li><a href="#inicio">O Início e o menu</a></li>
+      <li><a href="#quem">Quem usa o sistema</a></li>
+      <li><a href="#rh">A página RH</a></li>
+      <li><a href="#ia">Escreva e lance (a IA)</a></li>
+      <li><a href="#selo">O selo nos documentos</a></li>
       <li><a href="#ferias">Como as férias andam</a></li>
-      <li><a href="#fila">A Fila do RH</a></li>
-      <li><a href="#conferir">Receber o papel de férias</a></li>
-      <li><a href="#decidir">Quando você decide</a></li>
-      <li><a href="#controle">O Controle</a></li>
-      <li><a href="#banco">Banco de horas</a></li>
+      <li><a href="#decidir">Quando você decide as férias</a></li>
+      <li><a href="#lista-ferias">Cobrar e acompanhar as férias</a></li>
+      <li><a href="#conferir">Receber um documento</a></li>
+      <li><a href="#lancar-ferias">Lançar férias por quem não usa</a></li>
       <li><a href="#folgas">Folgas</a></li>
+      <li><a href="#banco">Banco de horas</a></li>
       <li><a href="#horas">Horas extras</a></li>
-      <li><a href="#entrega">Entrega ao RH</a></li>
+      <li><a href="#entrega">Memorando, escala e entrega</a></li>
       <li><a href="#papeis">Documentos</a></li>
-      <li><a href="#cadastro">Cadastro e feriados</a></li>
+      <li><a href="#cadastro">Servidores, feriados e auditoria</a></li>
       <li><a href="#cuidados">Cuidados e dúvidas</a></li>
     </ol>
   </nav>
 
+  <section id="novo">
+    <h2>1. O que mudou</h2>
+    <ul class="lista">
+      <li>O <b>Início</b> mostra o que espera por você e os botões do que mais se usa.</li>
+      <li>O menu ficou com um andar só. Tudo o que é do RH está no botão <b>RH</b>.</li>
+      <li>Você aparece como <b>diretora</b>: autoriza hora extra, aprova folga e assina no lugar do Secretário (basta um dos dois).</li>
+      <li>Documento sem aprovação sai com a marca <b>NÃO APROVADO – NÃO ASSINAR</b>. Aprovado, sai limpo e com selo.</li>
+      <li>Você pode escrever o que aconteceu com as suas palavras, e a <b>IA</b> preenche o lançamento. Só você tem esse botão.</li>
+      <li>Você vê <b>todos</b> os servidores da Saúde, mesmo os de setor que não usa o sistema.</li>
+    </ul>
+  </section>
+
   <section id="entrar">
-    <h2>1. Entrar</h2>
+    <h2>2. Entrar</h2>
     <ol class="passos">
       <li>Abra <a href="https://rh.saudesaomateusdosul.com.br">rh.saudesaomateusdosul.com.br</a>.</li>
       <li>O sistema leva você à tela do <b>Guia Saúde</b>. Entre com a sua matrícula e a sua senha.</li>
       <li>Se for uma senha provisória, o Guia pede uma senha nova, só sua, com pelo menos 6 caracteres.</li>
       <li>Você volta ao RH Saúde já dentro.</li>
     </ol>
-    <p>A senha é a mesma de todos os sistemas que entram pelo Guia Saúde. <b class="ui">Sair</b> sai de todos ao mesmo tempo. Esqueceu a senha? O responsável pelo seu setor, a coordenação da sua área ou a administração do Guia gera uma provisória.</p>
+    <p>A senha é a mesma de todos os sistemas que entram pelo Guia Saúde e vale por <b>90 dias</b>. <b class="ui">Sair</b> sai de todos ao mesmo tempo.</p>
     <div class="links">
       <a class="botao" href="https://rh.saudesaomateusdosul.com.br">Abrir o RH Saúde</a>
-      <a class="botao sec" href="https://guia-saude-app.vercel.app">Abrir o Guia Saúde (a conta e a Administração)</a>
+      <a class="botao sec" href="https://guia-saude-app.vercel.app">Abrir o Guia Saúde</a>
     </div>
   </section>
 
-  <section id="menu">
-    <h2>2. O menu</h2>
-    <p>O menu fica em grupos. Clique no grupo e as opções dele aparecem logo embaixo. Um número ao lado do grupo mostra o que está esperando por você. Em toda tela, o quadro do topo diz o que fazer agora (azul: é com você; amarelo: esperando outra pessoa; vermelho: algo deu errado; verde: em dia). E toda tela tem o botão <b class="ui">? Ajuda</b>, ao lado do título: ele explica para que serve a tela, como fazer e o que é bom saber. Onde um pedido espera alguém, a tela diz o nome da pessoa ("Esperando o parecer de Ana (ESF Rosas)"), e os selos dizem o passo: <b class="ui">Aguardando parecer</b> e <b class="ui">Aguardando decisão</b>.</p>
+  <section id="inicio">
+    <h2>3. O Início e o menu</h2>
+    <figure><img src="img/inicio.webp" width="1440" height="1126" loading="lazy" alt="O Início, com o aviso de pedidos esperando e as folgas para aprovar"><figcaption>O Início. Os nomes das imagens deste manual são inventados.</figcaption></figure>
+    <p>No alto fica o que espera por você. A cor diz de quem é a vez: <b>azul</b> é com você, <b>amarelo</b> é esperando outra pessoa, <b>vermelho</b> é problema ou está parado, <b>verde</b> está em dia. Pedido parado há mais de <b>5 dias</b> aparece destacado.</p>
     <div class="tab"><table>
-      <thead><tr><th>Grupo</th><th>O que tem dentro</th></tr></thead>
+      <thead><tr><th>No menu</th><th>O que tem</th></tr></thead>
       <tbody>
-        <tr><td>Férias</td><td>Minhas férias · Equipe · Fila do RH</td></tr>
-        <tr><td>Escala e frequência</td><td>Escala · Memorando · Horas extras · Entrega ao RH</td></tr>
+        <tr><td>Início</td><td>O que espera por você, os atalhos e os seus próprios pedidos</td></tr>
+        <tr><td>Férias e folgas</td><td>As suas férias e folgas</td></tr>
+        <tr><td>Horas extras</td><td>Abrir, acompanhar e a planilha do mês</td></tr>
         <tr><td>Documentos</td><td>Cartão ponto, declaração para licença e os documentos do estagiário</td></tr>
-        <tr><td>Gestão do RH</td><td>Controle · Servidores · Configuração · Auditoria</td></tr>
-        <tr><td>Meus dados</td><td>O seu cadastro</td></tr>
+        <tr><td>Escala</td><td>As escalas de todos os setores</td></tr>
+        <tr><td>Minha equipe</td><td>As férias que você decide, o mapa, o memorando e a entrega</td></tr>
+        <tr><td>RH</td><td>Tudo o que é do RH, de todos os setores</td></tr>
       </tbody>
     </table></div>
+    <p>Toda tela tem o botão <b class="ui">? Ajuda</b>, ao lado do título: ele explica para que serve a tela e como fazer.</p>
+  </section>
+
+  <section id="quem">
+    <h2>4. Quem usa o sistema</h2>
+    <p>Entram as 12 ESF, a Vigilância Epidemiológica, a Vacina, a Ginecologia/Obstetrícia e o Ambulatório.</p>
+    <p>Mesmo nesses setores, ficam de fora: saúde bucal, administrativo, escriturário, recepção, vigia e serviços gerais. Quem não usa vê uma tela dizendo para falar com o RH.</p>
+    <div class="nota"><b>Quem não usa continua na sua lista.</b> Por essas pessoas, quem lança é você: férias, folgas e banco de horas.</div>
+    <p>Mudou a decisão? Em <b>RH › Configuração › Quem usa o sistema</b>, ligue ou desligue o setor ou o cargo.</p>
+  </section>
+
+  <section id="rh">
+    <h2>5. A página RH</h2>
+    <span class="caminho">RH</span>
+    <figure><img src="img/rh.webp" width="1440" height="1126" loading="lazy" alt="A página RH, com os botões grandes e as folgas para aprovar"><figcaption>A página RH: os botões em cima, o que espera por você embaixo.</figcaption></figure>
+    <div class="tab"><table>
+      <thead><tr><th>Botão</th><th>Para que serve</th></tr></thead>
+      <tbody>
+        <tr><td><b class="ui">Escreva e lance</b></td><td>Escrever a frase e deixar a IA preencher</td></tr>
+        <tr><td><b class="ui">Conferir documento</b></td><td>Digitar o código e receber férias ou hora extra</td></tr>
+        <tr><td><b class="ui">Lançar e consultar</b></td><td>O Controle: férias, horas, banco de horas e folgas</td></tr>
+        <tr><td><b class="ui">Mapa de férias</b></td><td>Quem está fora em cada dia, de todos os setores</td></tr>
+        <tr><td><b class="ui">Abrir hora extra</b></td><td>Para uma ou várias pessoas</td></tr>
+        <tr><td><b class="ui">Entrega do mês</b></td><td>O que cada setor tem de trazer</td></tr>
+        <tr><td><b class="ui">Servidores</b></td><td>O cadastro de todos</td></tr>
+        <tr><td><b class="ui">Configuração</b></td><td>Quem usa o sistema e os feriados</td></tr>
+        <tr><td><b class="ui">Auditoria</b></td><td>Quem fez o quê, e quando</td></tr>
+      </tbody>
+    </table></div>
+    <p>Embaixo dos botões vêm as folgas para aprovar, as horas extras e as férias.</p>
+  </section>
+
+  <section id="ia">
+    <h2>6. Escreva e lance (a IA)</h2>
+    <span class="caminho">RH › Escreva e lance</span>
+    <figure><img src="img/lancar.webp" width="1440" height="812" loading="lazy" alt="A tela Escreva o que aconteceu, com uma frase de exemplo"><figcaption>Escreva do seu jeito e toque em Preencher para mim.</figcaption></figure>
+    <ol class="passos">
+      <li>Escreva quem, o quê, o dia e quantas horas ou dias. Por exemplo: “Bruna folgou dia 7 o dia inteiro, pelo banco de horas”.</li>
+      <li>Toque em <b class="ui">Preencher para mim</b>.</li>
+      <li>Se houver duas pessoas com o mesmo nome, escolha qual é.</li>
+      <li>Confira os campos. Corrija o que for preciso.</li>
+      <li>Toque em <b class="ui">Confirmar e gravar</b>. <b>Nada é gravado sem a sua confirmação.</b></li>
+    </ol>
+    <ul class="lista">
+      <li>Serve para banco de horas, folgas, dias de direito e férias de quem não usa o sistema.</li>
+      <li>O que foi aprovado no sistema já se lança sozinho. Se já estiver registrado, a tela avisa.</li>
+      <li>A IA não recebe nome, matrícula nem saldo: o sistema troca cada nome por um código.</li>
+      <li>Não escreva doença nem motivo de saúde.</li>
+      <li>A IA parou? Lance à mão em <b>Lançar e consultar</b>. Funciona igual.</li>
+    </ul>
+  </section>
+
+  <section id="selo">
+    <h2>7. O selo nos documentos</h2>
+    <p>Vale para férias e hora extra.</p>
+    <ul class="lista">
+      <li><b>NÃO APROVADO – NÃO ASSINAR</b>, em todas as folhas: falta aprovação. Ninguém assina, e você não recebe.</li>
+      <li><b>Selo de aprovado</b>: mostra quem aprovou, a data e um código. É esse código que você digita para receber.</li>
+    </ul>
+    <div class="nota">A confirmação no sistema <b>não é assinatura</b>. O documento continua precisando das assinaturas, no Oxy ou à caneta.</div>
   </section>
 
   <section id="ferias">
-    <h2>3. Como as férias andam</h2>
+    <h2>8. Como as férias andam</h2>
     <ol class="passos">
-      <li>O servidor registra as férias que quer tirar.</li>
-      <li>O responsável pelo setor (a antiga "chefia") dá o parecer.</li>
-      <li>A coordenação do setor decide.</li>
-      <li>Aprovado, o servidor gera o <b>Anexo VII</b> já preenchido, imprime e assina; o responsável pelo setor assina (no campo "Chefia imediata") e o Secretário (ou o Diretor) autoriza no papel, como na SASE.</li>
-      <li>O papel chega ao RH com as três assinaturas. O RH confere o código no sistema e marca como recebido.</li>
+      <li>O servidor pede, respondendo quatro perguntas.</li>
+      <li>O responsável pelo setor dá o parecer.</li>
+      <li>Quem coordena o setor decide.</li>
+      <li>Aprovadas, o servidor gera o documento com o selo e colhe as assinaturas.</li>
+      <li>O documento chega a você, que confere o código e recebe.</li>
     </ol>
-    <h3>Regras que o sistema já confere</h3>
+    <h3>São três assinaturas</h3>
     <ul class="lista">
-      <li>No máximo <b>2 períodos</b> por ano, e o 2º completa os 30 dias (20, quando vende 10).</li>
-      <li>Com a venda de 10 dias, o papel tem de ser entregue <b>70 dias antes</b> do início; sem venda, até o dia 15 do mês anterior.</li>
-      <li>O RH é avisado <b>3 meses antes</b> de cada período: a pessoa aparece em "A cobrar".</li>
-      <li>Se alguém muda as datas depois de gerar o papel, o papel antigo perde a validade e a pessoa gera outro.</li>
+      <li>a do <b>servidor</b>;</li>
+      <li>a de quem <b>coordena o setor</b>, no campo “Chefia imediata”: o Paulo nas ESF e no Ambulatório, a coordenadora da Epidemiologia, na Epidemiologia e na Vacina, você na Ginecologia;</li>
+      <li>a da <b>diretora ou do Secretário</b>. Na Ginecologia, como você já assina como coordenadora, quem autoriza é o Secretário.</li>
     </ul>
-  </section>
-
-  <section id="fila">
-    <h2>4. A Fila do RH</h2>
-    <span class="caminho">Férias › Fila do RH</span>
-    <p>A Fila abre com um quadro do que precisa de ação (vermelho quando há papel fora do prazo) e quatro números grandes. Clique num número para abrir a lista dele.</p>
-    <div class="tab"><table>
-      <thead><tr><th>Lista</th><th>Para que serve</th></tr></thead>
-      <tbody>
-        <tr><td>A cobrar</td><td>Quem tem férias chegando e ainda não entregou o papel. Depois de cobrar, clique em <b class="ui">Cobrei</b>.</td></tr>
-        <tr><td>Papéis para receber</td><td>O papel já foi gerado; falta chegar ao RH. O botão <b class="ui">Conferir e receber</b> leva à conferência pelo código.</td></tr>
-        <tr><td>Esperando decisão</td><td>Pedidos de setores sem coordenação, que o RH decide pelo botão <b class="ui">Decidir</b>.</td></tr>
-        <tr><td>Cadastros para aprovar</td><td>Quase sempre vazia: o cadastro de todos agora vem do Guia.</td></tr>
-        <tr><td>Recebidas</td><td>Os papéis já recebidos. <b class="ui">Reabrir</b> devolve o período para a pessoa gerar o papel de novo.</td></tr>
-        <tr><td>Todas as férias</td><td>Tudo, com filtro por mês e por setor. <b class="ui">Cancelar</b> cancela um período (é a palavra final do RH).</td></tr>
-      </tbody>
-    </table></div>
-    <p>O <b>Mapa de férias</b> mostra quem está de férias em cada dia, por setor. Ele fica no botão azul, com o desenho de um calendário, no alto de Férias › Equipe.</p>
-  </section>
-
-  <section id="conferir">
-    <h2>5. Receber o papel de férias</h2>
-    <span class="caminho">Férias › Fila do RH › Conferir código do papel</span>
-    <ol class="passos">
-      <li>Pegue o Anexo VII que a pessoa entregou. No rodapé há um <b>código de conferência</b> (por exemplo, 7K2F-3QX).</li>
-      <li>Digite o código e clique em <b class="ui">Conferir</b>.</li>
-      <li>Compare o nome, a matrícula, o setor e as datas da tela com o papel, e veja se ele tem as três assinaturas: a do servidor, a do responsável pelo setor e a autorização do Secretário (ou do Diretor).</li>
-      <li>Se estiver tudo certo e a tela disser "Papel válido: pode receber", clique em <b class="ui">Marcar como recebido</b>. O campo fica pronto para o código do próximo papel.</li>
-    </ol>
-    <div class="nota">Se o código não for achado, ou a tela disser que o período foi cancelado, o papel não vale mais: peça para a pessoa gerar o papel de novo no sistema.</div>
+    <p>O enfermeiro não assina o papel: a aprovação dele aparece no selo.</p>
+    <h3>Regras que o sistema confere</h3>
+    <ul class="lista">
+      <li>No máximo <b>2 períodos</b>, e o 2º completa os 30 dias (20, quando vende 10).</li>
+      <li>Com a venda de 10 dias, o documento chega <b>70 dias antes</b>; sem venda, até o dia 15 do mês anterior.</li>
+      <li>Mudou a data depois de gerar? O documento antigo perde a validade.</li>
+      <li>Se a data bater com folga, atestado ou hora extra, a tela <b>avisa</b>, mas não impede.</li>
+    </ul>
   </section>
 
   <section id="decidir">
-    <h2>6. Quando você decide</h2>
-    <span class="caminho">Férias › Equipe</span>
-    <p>Como Diretoria Geral, você decide as férias e as horas extras de quem trabalha em: Administrativo, Compras, Farmácia, Fisioterapia, Ginecologia/Obstetrícia, Odontologia, Recursos Humanos, TFD, Transportes, Pediatria e CRIA.</p>
+    <h2>9. Quando você decide as férias</h2>
+    <span class="caminho">Minha equipe</span>
+    <p>Você decide as férias dos setores da Diretoria Geral e cobre o Paulo quando ele está fora. As férias de quem coordena sozinho uma área, como a da Epidemiologia, também vêm para você.</p>
     <ol class="passos">
-      <li>Em <b>Equipe</b>, os pedidos que esperam por você aparecem com <b class="ui">Dar parecer</b> ou <b class="ui">Decidir</b>.</li>
-      <li>Abra o pedido, confira as datas e se há gente do mesmo cargo de férias ao mesmo tempo (o sistema avisa).</li>
-      <li>Aprove ou recuse. Para recusar, escreva o motivo.</li>
+      <li>Em <b>Minha equipe</b>, abra o pedido com <b class="ui">Decidir</b>.</li>
+      <li>Veja quem mais estará fora nesses dias.</li>
+      <li>Toque em <b class="ui">Aprovar</b> ou <b class="ui">Recusar</b>. Para recusar, escreva o motivo.</li>
     </ol>
-    <p>Você pode decidir antes do parecer do responsável pelo setor, se ele demorar. As suas próprias férias são aprovadas automaticamente no sistema; o papel continua indo ao Secretário.</p>
+    <p>E as <b>suas</b> férias? Ninguém aprova as próprias. Decide o Paulo, ou, se o Secretário já autorizou, você toca em <b class="ui">O Secretário autorizou</b>.</p>
   </section>
 
-  <section id="controle">
-    <h2>7. O Controle</h2>
-    <span class="caminho">Gestão do RH › Controle</span>
-    <p>O Controle reúne, só para o RH, as informações de todos os servidores. Tem quatro abas e uma ficha por pessoa.</p>
+  <section id="lista-ferias">
+    <h2>10. Cobrar e acompanhar as férias</h2>
+    <span class="caminho">RH</span>
+    <p>Na página RH, em <b>Férias</b>, toque num número para abrir a lista:</p>
     <div class="tab"><table>
-      <thead><tr><th>Aba</th><th>O que mostra</th></tr></thead>
+      <thead><tr><th>Lista</th><th>Para que serve</th></tr></thead>
       <tbody>
-        <tr><td>Férias</td><td>Por ano: o direito (30 dias, ou 20 com venda), o que foi tirado fora do sistema, o que foi pedido e o que falta marcar.</td></tr>
-        <tr><td>Horas</td><td>As horas extras aprovadas do mês, por pessoa, em banco e a pagar.</td></tr>
-        <tr><td>Banco de horas</td><td>O saldo de cada servidor.</td></tr>
-        <tr><td>Folgas</td><td>A lista de folgas, com filtro por motivo.</td></tr>
+        <tr><td>A cobrar</td><td>Férias aprovadas que começam em até 3 meses, sem documento. Depois de cobrar, toque em <b class="ui">Cobrei</b>.</td></tr>
+        <tr><td>Papéis para receber</td><td>O documento foi gerado; falta chegar.</td></tr>
+        <tr><td>Esperando decisão</td><td>Pedidos sem parecer ou decisão.</td></tr>
+        <tr><td>Cadastros para aprovar</td><td>Quase sempre vazia: o cadastro vem do Guia.</td></tr>
+        <tr><td>Recebidas</td><td>Consulta. <b class="ui">Reabrir</b> devolve para a pessoa gerar de novo; <b class="ui">Cancelar</b> cancela o período.</td></tr>
+        <tr><td>Todas as férias</td><td>Consulta, por mês e setor.</td></tr>
       </tbody>
     </table></div>
-    <p>Clique no nome de uma pessoa para abrir a <b>ficha</b> dela. Na ficha você lança as férias já tiradas fora do sistema (a "partida de férias" de um ano) e mexe no banco de horas.</p>
-    <p>O sistema diz "ano anterior", e não "vencidas", porque ele não sabe a data de admissão de cada um.</p>
+    <h3>O mapa de férias</h3>
+    <figure><img src="img/mapa.webp" width="1440" height="1126" loading="lazy" alt="O mapa de férias de um mês, com uma linha por pessoa"><figcaption>Azul cheio: aprovadas. Listrado: pedidas, ainda esperando.</figcaption></figure>
+    <p>Escolha o mês nas setas e, se quiser, o setor e o cargo.</p>
   </section>
 
-  <section id="banco">
-    <h2>8. Banco de horas</h2>
-    <span class="caminho">Gestão do RH › Controle › Banco de horas</span>
-    <p>A sua planilha "Banco de horas 2026" já está no sistema: o saldo de 2025 em 01/01/2026 e um lançamento por mês até setembro, para 114 servidores. O saldo é calculado em horas e minutos certos.</p>
-    <p>O saldo muda sozinho com:</p>
-    <ul class="lista">
-      <li>as horas extras aprovadas como <b>banco</b> nas SASEs (somam);</li>
-      <li>as <b>folgas por banco de horas</b> que você lança (descontam);</li>
-      <li>os <b>ajustes</b> que você lança na ficha, com motivo (somam ou descontam).</li>
-    </ul>
-    <h3>Na ficha da pessoa</h3>
-    <ul class="lista">
-      <li><b class="ui">Lançar a partida</b>: o saldo oficial numa data. O sistema conta tudo dali em diante. Cada pessoa tem uma partida só; lançar de novo substitui.</li>
-      <li><b class="ui">Lançar o ajuste</b>: uma correção, positiva ou negativa, sempre com o motivo.</li>
-    </ul>
-    <div class="nota">De outubro em diante, não é preciso lançar o mês na mão: as horas entram pelas SASEs aprovadas e saem pelas folgas. Use o ajuste só para corrigir.</div>
+  <section id="conferir">
+    <h2>11. Receber um documento</h2>
+    <span class="caminho">RH › Conferir documento</span>
+    <figure><img src="img/conferir.webp" width="1440" height="628" loading="lazy" alt="A tela Conferir documento, com o campo do código"><figcaption>O mesmo lugar serve para férias e hora extra.</figcaption></figure>
+    <ol class="passos">
+      <li>Digite o <b>código do selo</b> (por exemplo, 7K2F-3QX) e toque em <b class="ui">Conferir</b>.</li>
+      <li>Compare o nome e as datas da tela com o documento.</li>
+      <li>Veja se ele tem <b>todas as assinaturas</b>: três nas férias; as partes 2, 3, 4 e 5 na hora extra.</li>
+      <li>Tudo certo? Marque como recebido.</li>
+    </ol>
+    <div class="nota">Código não achado, pedido cancelado ou marca “NÃO APROVADO”: o documento não vale. Peça outro.</div>
+  </section>
+
+  <section id="lancar-ferias">
+    <h2>12. Lançar férias por quem não usa</h2>
+    <span class="caminho">RH › Lançar e consultar</span>
+    <ol class="passos">
+      <li>Em <b>Lançar e consultar</b>, aba <b>Férias</b>, toque no nome da pessoa.</li>
+      <li>Na ficha, em <b>Lançar férias</b>, escolha as datas e grave.</li>
+      <li>Elas aparecem no mapa e na escala.</li>
+    </ol>
+    <p>Os dias que a pessoa tirou antes do sistema vão em <b>Férias gozadas fora do app</b>, na mesma ficha.</p>
   </section>
 
   <section id="folgas">
-    <h2>9. Folgas</h2>
-    <span class="caminho">Gestão do RH › Controle › Folgas</span>
-    <p>Só o RH lança folgas. É uma linha por pessoa e por dia, com o motivo.</p>
-    <h3>Trabalho nas eleições</h3>
+    <h2>13. Folgas</h2>
+    <span class="caminho">RH › Lançar e consultar › Folgas</span>
+    <h3>A pessoa pede, você aprova</h3>
+    <p>Os pedidos aparecem no Início e na página RH, com quem mais está fora no dia e, no banco de horas, o saldo antes e depois. Toque em <b class="ui">Aprovar a folga</b> ou <b class="ui">Não aprovar</b>. Basta você ou o Paulo, e ninguém aprova a própria. Aprovada, ela entra sozinha na escala.</p>
+    <h3>Dar os dias de direito</h3>
+    <figure><img src="img/folgas.webp" width="1440" height="1126" loading="lazy" alt="A aba Folgas do Controle, com o formulário Lançar folga"><figcaption>A aba Folgas, em Lançar e consultar.</figcaption></figure>
     <ol class="passos">
-      <li>Primeiro, <b class="ui">Lançar o direito</b>, a partir da declaração do TRE (por exemplo, "Eleições 2026, 1º turno", 2 dias).</li>
-      <li>Depois, em cada dia de folga, <b class="ui">Lançar a folga</b> com o motivo eleições. O sistema desconta do direito e não deixa passar dos dias que a pessoa tem.</li>
+      <li>Recebeu a declaração (eleição, doação de sangue ou outro direito)? Abra a aba <b>Folgas</b>.</li>
+      <li>Em <b>Lançar dias de folga a que a pessoa tem direito</b>, escolha a pessoa, diga o que é e quantos dias, e toque em <b class="ui">Lançar o direito</b>.</li>
+      <li>A pessoa vê os dias e escolhe quando folgar. Se ela não usa o sistema, lance a folga você mesma, em <b>Lançar folga</b>.</li>
     </ol>
-    <h3>Banco de horas</h3>
-    <p>Lance a folga com o motivo banco de horas e as horas do dia. Ela desconta do saldo da pessoa.</p>
-    <h3>Outro motivo</h3>
-    <p>Escreva um texto curto. <b>Não escreva diagnóstico nem doença.</b></p>
-    <p>Lançou errado? Use <b class="ui">Tirar</b> e lance de novo.</p>
+    <p>Lançou errado? Toque em <b class="ui">Tirar</b> e lance de novo. <b>Não escreva diagnóstico nem doença.</b></p>
+  </section>
+
+  <section id="banco">
+    <h2>14. Banco de horas</h2>
+    <span class="caminho">RH › Lançar e consultar › Banco de horas</span>
+    <p>A sua planilha de 2026 já está no sistema, com o saldo de 2025 e um lançamento por mês até setembro.</p>
+    <h3>O saldo muda sozinho com</h3>
+    <ul class="lista">
+      <li>as horas extras para <b>banco</b>, quando você <b>recebe o documento</b>. Antes disso, aparecem como “aguardando documento”;</li>
+      <li>as <b>folgas por banco de horas</b> aprovadas ou lançadas, que descontam.</li>
+    </ul>
+    <h3>Na ficha da pessoa</h3>
+    <ul class="lista">
+      <li><b class="ui">Lançar a partida</b>: o saldo oficial numa data. Lançar de novo substitui.</li>
+      <li><b class="ui">Lançar o ajuste</b>: uma correção, para mais ou para menos, sempre com o motivo.</li>
+    </ul>
+    <div class="nota">A pessoa <b>não vê o próprio saldo</b>. Quem vê é você e a coordenação do setor dela.</div>
   </section>
 
   <section id="horas">
-    <h2>10. Horas extras</h2>
-    <span class="caminho">Escala e frequência › Horas extras</span>
+    <h2>15. Horas extras</h2>
+    <span class="caminho">Horas extras</span>
+    <p>Só <b>você e o Paulo</b> abrem hora extra. Enfermeiro e servidor não abrem nem para si.</p>
+    <h3>Abrir</h3>
+    <figure><img src="img/nova.webp" width="1440" height="1126" loading="lazy" alt="O primeiro passo de Abrir hora extra, com a busca de pessoas"><figcaption>Uma ou várias pessoas, de qualquer setor. Sai um documento para cada uma.</figcaption></figure>
+    <ol class="passos">
+      <li>Escolha quem vai fazer.</li>
+      <li>Diga os dias e o horário.</li>
+      <li>Explique por que ela é necessária. Há um exemplo em cada campo.</li>
+      <li>Confira e toque em <b class="ui">Confirmar e abrir</b>. Aberta por você para outra pessoa, <b>já sai autorizada</b>.</li>
+      <li>Gere o documento. Você assina as partes 2 e 3, e a pessoa assina a parte 4. Depois toque em <b class="ui">Já assinamos e mandei</b>.</li>
+    </ol>
+    <h3>Autorizar as que o Paulo abriu</h3>
+    <p>Elas aparecem em <b>Horas extras para você autorizar</b>. Toque em <b class="ui">Autorizar</b> ou <b class="ui">Não autorizar</b>. A sua assinatura no documento continua necessária. Se ele mandar ao Secretário, é o Paulo quem marca que ele autorizou.</p>
+    <h3>Depois do serviço</h3>
+    <ol class="passos">
+      <li>Quem abriu confirma as horas, em <b class="ui">Fez como previsto</b>, ou escreve as que foram diferentes.</li>
+      <li>A parte 5 do documento é preenchida e assinada, e ele chega ao RH.</li>
+      <li>Em <b>Horas extras para receber</b>, confira as partes 2, 3, 4 e 5 e toque em <b class="ui">Recebi assinado</b>. Falta uma? Toque em <b class="ui">Falta assinatura</b>, e volta para quem abriu.</li>
+    </ol>
     <ul class="lista">
-      <li>A <b>SASE</b> é o pedido e a autorização de hora extra. O responsável pelo setor preenche, uma por servidor, e o sistema gera o papel no modelo novo da Central (2 folhas) para o Secretário assinar.</li>
-      <li>Depois do serviço, lançam-se as horas feitas na própria SASE. Aprovadas pelo responsável pelo setor, elas vão para a planilha do mês e para o banco de horas.</li>
-      <li>O quadro 5 do papel (a homologação do responsável pelo setor) só se assina <b>depois do serviço</b>. Antes das horas feitas, o PDF sai com o aviso "Assinar só depois de realizado o serviço" e o último dia previsto; com as horas lançadas e aprovadas, o PDF sai de novo com o quadro preenchido.</li>
-      <li>A <b>Planilha do mês</b> de cada setor junta as horas aprovadas, no modelo de sempre, pronta para imprimir.</li>
-      <li>O RH vê todas as SASEs, mas não as preenche.</li>
+      <li>Ninguém faz a hora extra antes da autorização.</li>
+      <li>Ninguém autoriza nem confirma as próprias horas. As do Paulo, quem confirma é você.</li>
+      <li>Cargo comissionado não faz hora extra.</li>
+      <li>Na primeira do ano em cada setor, a tela pergunta o número: se a última do livro foi a 30, escreva 31.</li>
+      <li>A <b>planilha do mês</b> de cada setor fica no fim da página Horas extras.</li>
     </ul>
   </section>
 
   <section id="entrega">
-    <h2>11. Entrega ao RH</h2>
-    <span class="caminho">Escala e frequência › Entrega ao RH</span>
-    <p>Mostra, por setor e por mês, tudo o que o responsável pelo setor tem de entregar ao RH no começo do mês, com o botão para abrir cada papel e um aviso quando falta algo:</p>
-    <ul class="lista">
-      <li>o memorando do mês;</li>
-      <li>as SASEs e a planilha de horas extras;</li>
-      <li>o ponto manual e as declarações;</li>
-      <li>a escala do mês seguinte;</li>
-      <li>as férias de estagiário e os Anexos VII esperando entrega.</li>
-    </ul>
-    <p>A tela abre no mês que acabou. Escolha o setor no alto. Ela serve para você saber o que vai chegar de cada unidade.</p>
+    <h2>16. Memorando, escala e entrega</h2>
+    <span class="caminho">RH › Entrega do mês</span>
+    <p>O <b>memorando</b> e a <b>escala</b> continuam com o responsável pelo setor e a coordenação dele. Você vê todos, mas não precisa fazer.</p>
+    <p>Em <b>Entrega do mês</b>, escolha o setor: a lista mostra o que ele tem de trazer (memorando, horas extras, planilha, ponto manual, declarações, escala do mês seguinte e férias). O que tem <b>!</b> ainda falta. A tela abre no mês que acabou.</p>
+    <p>O <b>atestado</b> vem pelo memorando, como sempre. Na escala, o enfermeiro marca só a letra e o período, sem o motivo.</p>
   </section>
 
   <section id="papeis">
-    <h2>12. Documentos</h2>
+    <h2>17. Documentos</h2>
     <span class="caminho">Documentos</span>
-    <p>Até 08/11/2026 esta parte se chamava "Papéis". A página tem "Para você", "Para a sua equipe" e, embaixo, os documentos já gerados.</p>
     <ul class="lista">
-      <li><b>Cartão ponto:</b> o RH gera o de qualquer servidor, com os dias de férias e os feriados já marcados.</li>
+      <li><b>Cartão ponto:</b> você gera o de qualquer servidor, com férias e feriados já marcados.</li>
       <li><b>Declaração para licença por doença em pessoa da família:</b> só o próprio servidor gera, e só ele e o RH veem.</li>
-      <li><b>Estagiários:</b> os dados para o contrato e o requerimento de férias do estagiário.</li>
-      <li>Em <b>Documentos gerados</b> fica tudo o que já foi gerado. <b class="ui">Baixar de novo</b> tira o mesmo documento outra vez.</li>
+      <li><b>Estagiários:</b> os dados para o contrato e o requerimento de férias.</li>
+      <li>Em <b>Documentos gerados</b>, <b class="ui">Baixar de novo</b> tira o mesmo documento outra vez.</li>
     </ul>
   </section>
 
   <section id="cadastro">
-    <h2>13. Cadastro e feriados</h2>
+    <h2>18. Servidores, feriados e auditoria</h2>
+    <span class="caminho">RH</span>
     <h3>Servidores</h3>
-    <span class="caminho">Gestão do RH › Servidores</span>
-    <p>Aqui você consulta o cadastro de cada servidor. <b>Nome, setor, cargo e vínculo são corrigidos no Guia Saúde</b> (botão "Editar no Guia"), não no RH. Setores, responsáveis pelo setor e coordenações também moram no Guia, na Administração.</p>
-    <p>Como você tem o papel de <b>Administração</b>, na ficha do servidor você também muda o <b>papel</b> dele no RH (Servidor, Recursos Humanos ou Administração) e a <b>situação</b> (ativa ou desativada). Dê o papel de RH ou de Administração só a quem trabalha no RH.</p>
-    <h3>Auditoria</h3>
-    <span class="caminho">Gestão do RH › Auditoria</span>
-    <p>O histórico de tudo o que foi feito no sistema, com quem fez e quando. Serve para tirar dúvidas como "quem aprovou estas férias?" ou "quem lançou esta folga?".</p>
+    <p>O cadastro de todos, para consulta. <b>Nome, setor, cargo e vínculo se corrigem no Guia Saúde</b>, no botão “Editar no Guia”. Como você é da Administração, muda aqui o <b>papel</b> da pessoa no RH e a <b>situação</b>. Dê o papel de RH ou de Administração só a quem trabalha no RH.</p>
     <h3>Feriados</h3>
-    <span class="caminho">Gestão do RH › Configuração</span>
-    <p>Os feriados valem para todas as escalas. Os nacionais entram por um botão. Os municipais, o Carnaval e o Corpus Christi entram à mão, conforme o decreto.</p>
+    <p>Em <b>Configuração</b>. Os nacionais entram por um botão. Os municipais, o Carnaval e o Corpus Christi entram à mão, conforme o decreto. Valem para todas as escalas.</p>
+    <h3>Auditoria</h3>
+    <p>O histórico de tudo: quem fez o quê, e quando.</p>
   </section>
 
   <section id="cuidados">
-    <h2>14. Cuidados e dúvidas</h2>
+    <h2>19. Cuidados e dúvidas</h2>
     <ul class="lista">
-      <li>O sistema não guarda dado de doença: não escreva diagnóstico, CID ou nome de paciente em campo nenhum.</li>
-      <li>Nada é apagado: o certo é cancelar, tirar ou desativar. Tudo fica registrado no histórico, com o nome de quem fez.</li>
-      <li>O cadastro e as senhas são do Guia Saúde. No RH você consulta e confere.</li>
-      <li>Qualquer dúvida ou erro, fale com o Paulo (Coordenação da Atenção Primária à Saúde).</li>
+      <li>Não escreva diagnóstico, CID nem nome de paciente em campo nenhum.</li>
+      <li>Nada é apagado: o certo é cancelar, tirar ou desativar. Tudo fica no histórico, com o nome de quem fez.</li>
+      <li>Quando você está fora, quem cobre é o Paulo, e o contrário também. Se as férias de vocês dois baterem, o sistema avisa.</li>
+      <li>Qualquer dúvida ou erro, fale com o Paulo.</li>
     </ul>
   </section>
 
